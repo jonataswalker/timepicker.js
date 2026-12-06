@@ -73,7 +73,7 @@
     },
     "overrides": {
         "basic-ftp": "^6.2.6",
-        "minimatch": "^11.0.8"
+        "minimatch": "^11.0.10"
     },
     "funding": "https://github.com/sponsors/jonataswalker"
 }
